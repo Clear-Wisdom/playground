@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Twin Playground</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Digital Twin Playground</h1>
+    </header>
+
+    <main class="main-area">
+      <div class="stage" id="stage"></div>
+      <aside class="chat" id="chat"></aside>
+    </main>
+
+    <div class="tab-row">
+      <button class="tab-btn" data-panel="persona">Persona</button>
+      <button class="tab-btn" data-panel="questions">Questions</button>
+    </div>
+  </div>
+
+  <div class="sheet" id="sheet" role="dialog" aria-labelledby="sheetTitle">
+    <div class="sheet-header">
+      <h2 id="sheetTitle">Persona</h2>
+      <button class="sheet-close" id="sheetClose" aria-label="Close">×</button>
+    </div>
+    <div class="sheet-body">
+      <div class="panel" data-panel="persona" id="personaPanel"></div>
+      <div class="panel" data-panel="questions" id="questionsPanel"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
